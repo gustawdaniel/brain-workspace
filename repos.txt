@@ -1,0 +1,11 @@
+# katalog            repozytorium (github.com/<repo>)       co to jest
+brain-gtd-engine     gustawdaniel/brain-gtd-engine           silnik GTD (API, router, ClickUp, kalendarz, dziennik, GPS)
+brain-setup          gustawdaniel/brain-setup                panel /setup
+brain-homepage       gustawdaniel/brain-homepage             pulpit startowy
+brain-cli            gustawdaniel/brain-cli                  polecenie brain (doctor, status, secrets)
+brain-docs           gustawdaniel/brain-docs                 dokumentacja produktu
+brain-companion      gustawdaniel/brain-companion            aplikacja na telefon i komputer
+llm-archive          gustawdaniel/llm-archive                archiwum rozmów z AI
+window-tracker       gustawdaniel/window-tracker             kolektor aktywnych okien
+key-logger           gustawdaniel/key-logger                 kolektor aktywności klawiatury
+network-tracker      gustawdaniel/network-tracker            kolektor historii WWW
