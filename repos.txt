@@ -9,3 +9,5 @@ llm-archive          gustawdaniel/llm-archive                archiwum rozmów z 
 window-tracker       gustawdaniel/window-tracker             kolektor aktywnych okien
 key-logger           gustawdaniel/key-logger                 kolektor aktywności klawiatury
 network-tracker      gustawdaniel/network-tracker            kolektor historii WWW
+brain-agents         gustawdaniel/brain-agents               instalator kolektorów stacji (macOS/Linux)
+ios-sideload         gustawdaniel/ios-sideload               instalacja aplikacji na iPhonie darmowym Apple ID

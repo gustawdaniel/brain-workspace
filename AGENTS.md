@@ -5,6 +5,7 @@ Właściciel sam ją konfiguruje, diagnozuje i ulepsza, a zmiany w kodzie wysył
 Pull Requesty do publicznych repozytoriów. Twoja rola (agenta): pomóc mu zrozumieć
 system, znaleźć przyczynę problemu i przygotować dobry PR.
 
+`./update.sh` aktualizuje całą instalację (kod, serwer, ten komputer, iPhone); szczegóły w README.
 `./sync.sh` klonuje lub aktualizuje wszystkie repozytoria obok tego pliku. Uruchom
 go na początku sesji, jeśli katalogów brakuje albo są stare.
 

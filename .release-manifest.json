@@ -1,12 +1,12 @@
 {
   "target": "workspace",
   "repo": "gustawdaniel/brain-workspace",
-  "monorepo_sha": "f242b6f246ab848f7d7370e38f5c5fac6057effc",
-  "monorepo_tag": "v2026.11.14",
-  "monorepo_ref": "v2026.11.14",
-  "timestamp": "2026-11-29T08:25:49.860485+00:00",
-  "files_count": 9,
-  "total_size_bytes": 13344,
+  "monorepo_sha": "ec6ed2868ae21807a02cbfa4caf8e3050d6ae2cd",
+  "monorepo_tag": "v2026.11.15",
+  "monorepo_ref": "v2026.11.15",
+  "timestamp": "2026-11-29T09:12:36.109772+00:00",
+  "files_count": 10,
+  "total_size_bytes": 21637,
   "files": [
     {
       "path": ".gitignore",
@@ -15,8 +15,8 @@
     },
     {
       "path": "AGENTS.md",
-      "size": 4330,
-      "sha256": "58a088446865e9138f8b6497c2494ab5279053d4db01f5883b5be12c5e6d32c4"
+      "size": 4434,
+      "sha256": "3b0871688eddf3894e071c305476bc11856f1c13d92ab4169cc3b90c144191f2"
     },
     {
       "path": "CLAUDE.md",
@@ -35,8 +35,8 @@
     },
     {
       "path": "README.md",
-      "size": 768,
-      "sha256": "c58893300f7b670854efc56cbd805da11c8c29fdccaac3d74fb1d7f70f73de77"
+      "size": 1001,
+      "sha256": "c7dacc5fae635b58dfc305063159870a1fa3969c8305d5bfdeb77ed125e03971"
     },
     {
       "path": "SECURITY.md",
@@ -45,13 +45,18 @@
     },
     {
       "path": "repos.txt",
-      "size": 967,
-      "sha256": "769c947591f639423f83296b200e7acb0a68b3871ce03991e647b9d5fb94fee7"
+      "size": 1183,
+      "sha256": "f8c262515d7560627159d96240da56cf1782f85bba5cf61a34184daf2aa7e88a"
     },
     {
       "path": "sync.sh",
       "size": 1494,
       "sha256": "1ecad780efeac051030e189e71f54f0ef0a082e4c550502b220d30de9c30c3d6"
+    },
+    {
+      "path": "update.sh",
+      "size": 7740,
+      "sha256": "7a6bf99ff3f86e2d380af6ad99862f904e7cccce75d25c1f0eda3d0080959a76"
     }
   ]
 }
