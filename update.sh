@@ -114,6 +114,16 @@ if want mac; then
 		rm -f "$inst"
 	fi
 
+	# Watcher rozmów agentów (Claude Code, Codex, Goose…): działa z klonu llm-archive
+	if [ "$OS" = Darwin ] && [ -f "${HOME}/Library/LaunchAgents/com.brain.llm-agent-watcher.plist" ] && [ -d "${WORKSPACE}/llm-archive" ]; then
+		if (cd "${WORKSPACE}/llm-archive" && uv sync --no-dev -q) 2>/dev/null; then
+			launchctl kickstart -k "gui/$(id -u)/com.brain.llm-agent-watcher" 2>/dev/null
+			ok "watcher llm-archive: zależności aktualne, zrestartowany"
+		else
+			warn "watcher llm-archive: uv sync nie przeszedł (brew install uv?)"
+		fi
+	fi
+
 	# Wtyczka Safari + demon wtyczki (z wydania llm-archive)
 	if [ "$OS" = Darwin ] && [ -d "${HOME}/Applications/Brain LLM Sync.app" ]; then
 		tmp="$(mktemp -d)"

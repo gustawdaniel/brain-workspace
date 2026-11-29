@@ -1,12 +1,12 @@
 {
   "target": "workspace",
   "repo": "gustawdaniel/brain-workspace",
-  "monorepo_sha": "ec6ed2868ae21807a02cbfa4caf8e3050d6ae2cd",
-  "monorepo_tag": "v2026.11.15",
-  "monorepo_ref": "v2026.11.15",
-  "timestamp": "2026-11-29T09:12:36.109772+00:00",
+  "monorepo_sha": "62bc05144cc4b4afb864bb5255d7ff6255a7a94a",
+  "monorepo_tag": null,
+  "monorepo_ref": "HEAD",
+  "timestamp": "2026-11-29T09:28:25.743502+00:00",
   "files_count": 10,
-  "total_size_bytes": 21637,
+  "total_size_bytes": 22181,
   "files": [
     {
       "path": ".gitignore",
@@ -55,8 +55,8 @@
     },
     {
       "path": "update.sh",
-      "size": 7740,
-      "sha256": "7a6bf99ff3f86e2d380af6ad99862f904e7cccce75d25c1f0eda3d0080959a76"
+      "size": 8284,
+      "sha256": "00f9542b9ebea87052687290d541238ec97f9de453ba8225e2991ff61ec6dc53"
     }
   ]
 }
